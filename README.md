@@ -4,7 +4,8 @@
 
 > *A nonlinear whiteboard for DeepSeek Harness sessions — cards on a tldraw canvas are display units of real DSH sessions, not a separate chat.*
 
-> 当前版本 **v0.43.0**。当前进度/已知问题见 [docs/实施进度-压缩版.md](docs/实施进度-压缩版.md)，架构细节见 [ARCHITECTURE.md](ARCHITECTURE.md)。
+> 当前版本 **v0.43.0**（v2 重构进行中）。当前进度/已知问题见 [docs/实施进度-压缩版.md](docs/实施进度-压缩版.md)，架构细节见 [ARCHITECTURE.md](ARCHITECTURE.md)。
+> **AI／协作者请先读 [AGENTS.md](AGENTS.md)**，再按其中顺序读 Intent / 用户地图 / Spec。
 > 名字暂定 `dsh-jiashi`；「共工」（多人协作模式）是后续阶段。
 
 ## 为什么是画布（设计动机）
